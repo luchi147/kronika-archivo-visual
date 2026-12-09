@@ -40,11 +40,7 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; }
 .apertura-texto .bajada { max-width: 410px; margin-bottom: 25px; }
 .apertura-imagen { padding-bottom: 22px; }
 .destacado { margin: 0; }
-.foto-portada { background: var(--suave); color: var(--tinta); padding: 24px; min-height: 380px; aspect-ratio: 4 / 3; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; border: 1px solid var(--linea); }
-.foto-portada strong { font-size: clamp(5rem, 14vw, 11rem); line-height: .85; letter-spacing: -.1em; font-weight: 800; }
-.foto-portada strong span { color: var(--acento); font: inherit; }
-.foto-portada > span { font-family: 'Courier New', monospace; font-size: .78rem; text-transform: uppercase; }
-.imagen-destacada { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.imagen-destacada { display: block; width: 100%; height: auto; max-height: 620px; object-fit: contain; background: var(--suave); }
 .pie-foto { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; font-size: .8rem; margin: 12px 0 0; }
 .pie-foto p { font-size: 1.35rem; font-weight: bold; line-height: 1.25; margin: 3px 0 0; }
 .accion { display: inline-block; background: var(--tinta); color: var(--papel); text-decoration: none; border: 1px solid var(--tinta); padding: 12px 20px; font-weight: bold; cursor: pointer; }
@@ -70,7 +66,8 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; }
 .registro .accion { align-self: flex-start; margin-top: auto; }
 .reserva-foto { background: var(--suave); color: var(--tinta); min-height: 215px; aspect-ratio: 4 / 3; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--linea); }
 .reserva-foto strong { font-size: clamp(3rem, 7vw, 6rem); letter-spacing: -.08em; line-height: 1; }
-.foto-registro { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.foto-registro { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: var(--suave); }
+#ficha-imagen .foto-registro { aspect-ratio: auto; max-height: 65vh; }
 dialog { border: 1px solid var(--tinta); background: var(--papel); color: var(--tinta); max-width: 640px; width: calc(100% - 32px); max-height: 90vh; overflow: auto; padding: 26px; }
 dialog::backdrop { background: rgba(36, 34, 31, .75); }
 .dialogo-cabecera, .ficha-controles { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
@@ -98,16 +95,14 @@ dd { margin: 0 0 18px; }
 .pie p { margin: 0; }
 @media (max-width: 991px) {
     .apertura-texto { padding: 18px 0 32px; }
-    .foto-portada { min-height: 0; }
-}
+    }
 @media (max-width: 767px) {
     .marco { padding-left: 18px; padding-right: 18px; }
     .cabecera-interior { gap: 18px; }
     nav { gap: 8px 16px; }
     .apertura { margin-top: 20px; margin-bottom: 35px; }
     .apertura-texto { padding: 18px 0 28px; }
-    .foto-portada { padding: 18px; }
-    .edicion { font-size: .7rem; }
+        .edicion { font-size: .7rem; }
     .inicio h1 { font-size: clamp(3rem, 12vw, 5rem); }
     .pie-foto p { font-size: 1.1rem; }
     .titulo-pagina { padding-top: 40px; }

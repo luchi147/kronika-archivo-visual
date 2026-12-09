@@ -1,14 +1,17 @@
+// Cada pregunta relaciona una imagen de la colección con su título.
 const preguntas = [
-    { pista: '¿Qué registro corresponde al Archivo 001, ubicado en Villa Lugano?', opciones: ['Abasto', 'Elefante Blanco', 'Planetario'], correcta: 1 },
-    { pista: '¿Cuál es la película argentina del año 2009 incluida en la colección?', opciones: ['Plan B', 'Cine Gaumont', 'Biblioteca Nacional'], correcta: 0 },
-    { pista: '¿Qué ficha propone pensar la conservación y transmisión de la memoria desde la arquitectura?', opciones: ['Planetario', 'Abasto', 'Biblioteca Nacional'], correcta: 2 },
-    { pista: '¿Cuál de estos registros invita a pensar el cine como experiencia colectiva?', opciones: ['Elefante Blanco', 'Cine Gaumont', 'Abasto'], correcta: 1 },
-    { pista: '¿Qué registro pertenece a la categoría Cultura y está relacionado con la observación del cielo?', opciones: ['Planetario', 'Plan B', 'Biblioteca Nacional'], correcta: 0 }
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/elefante-blanco.webp", "alt": "Edificio en blanco y negro sobre fondo azul con un rectángulo rojo.", "opciones": ["Elefante Blanco", "Partenón de Libros", "Plan B"], "correcta": 0},
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/partenon-de-libros.webp", "alt": "Estructura cubierta de libros y transeúntes en blanco y negro sobre fondo naranja.", "opciones": ["Funny Games", "Partenón de Libros", "Elefante Blanco"], "correcta": 1},
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/plan-b.webp", "alt": "Dos hombres recostados en la parte inferior de una composición oscura.", "opciones": ["Plan B", "Vidas detrás del vidrio", "Funny Games"], "correcta": 0},
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/funny-games.webp", "alt": "Composición oscura de mesa y sillas con el título Funny Games.", "opciones": ["La ciudad despierta", "Plan B", "Funny Games"], "correcta": 2},
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/ciudad-despierta.webp", "alt": "Edificios de oficinas de noche con ventanas encendidas y luces azules.", "opciones": ["Vidas detrás del vidrio", "La ciudad despierta", "Elefante Blanco"], "correcta": 1},
+    {"pista": "¿A qué registro corresponde esta imagen?", "imagen": "img/vida-detras-del-vidrio.webp", "alt": "Fachada oscura con filas de ventanas, algunas iluminadas en amarillo.", "opciones": ["Partenón de Libros", "Funny Games", "Vidas detrás del vidrio"], "correcta": 2}
 ];
 let actual = 0;
 let puntos = 0;
 let estado = 'inicio';
 const pregunta = document.getElementById('pregunta');
+const imagenPregunta = document.getElementById('imagen-pregunta');
 const progreso = document.getElementById('progreso');
 const opciones = document.getElementById('opciones');
 const respuesta = document.getElementById('respuesta');
@@ -19,6 +22,9 @@ function mostrarPregunta() {
     const datos = preguntas[actual];
     progreso.textContent = 'Pregunta ' + (actual + 1) + ' / ' + preguntas.length + ' — Aciertos: ' + puntos;
     pregunta.textContent = datos.pista;
+    imagenPregunta.src = datos.imagen;
+    imagenPregunta.alt = datos.alt;
+    imagenPregunta.hidden = false;
     opciones.replaceChildren();
     respuesta.textContent = '';
     avanzar.hidden = true;
@@ -51,6 +57,7 @@ function comprobarRespuesta(indice) {
 }
 function terminar() {
     estado = 'fin';
+    imagenPregunta.hidden = true;
     progreso.textContent = 'Desafío finalizado';
     pregunta.textContent = puntos + ' de ' + preguntas.length + ' aciertos';
     opciones.replaceChildren();
