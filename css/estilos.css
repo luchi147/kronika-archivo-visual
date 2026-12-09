@@ -31,14 +31,22 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.75rem); font-weight: 700; letter-spacing: -
 h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; }
 .etiqueta { font-family: 'Courier New', monospace; font-size: .78rem; font-weight: bold; letter-spacing: .055em; text-transform: uppercase; }
 .bajada { font-size: clamp(1.1rem, 2vw, 1.35rem); max-width: 580px; }
-.apertura { margin-top: 48px; margin-bottom: 64px; border-bottom: 1px solid var(--tinta); }
-.apertura-texto { padding: 28px 28px 42px 0; }
-.apertura-texto .etiqueta { margin-bottom: 40px; }
-.apertura-imagen { padding-bottom: 18px; }
-.foto-portada { background: var(--acento); color: var(--papel); padding: 24px; min-height: 400px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
-.foto-portada strong { font-size: clamp(4rem, 11vw, 9rem); line-height: .7; letter-spacing: -.1em; }
-.foto-portada span { font-family: 'Courier New', monospace; font-size: .8rem; }
-.pie-foto { font-size: .8rem; margin: 12px 0 0; }
+/* Portada editorial: la grilla de dos columnas se resuelve con Bootstrap. */
+.edicion { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; padding: 14px 0; border-bottom: 1px solid var(--linea); font-family: 'Courier New', monospace; font-size: .76rem; text-transform: uppercase; }
+.apertura { margin-top: 36px; margin-bottom: 54px; border-bottom: 1px solid var(--tinta); }
+.apertura-texto { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 30px 36px 48px 0; }
+.apertura-texto .etiqueta { margin-bottom: 28px; color: var(--acento); }
+.inicio h1 { font-size: clamp(3rem, 7.4vw, 6.6rem); line-height: .95; margin-bottom: 26px; }
+.apertura-texto .bajada { max-width: 410px; margin-bottom: 25px; }
+.apertura-imagen { padding-bottom: 22px; }
+.destacado { margin: 0; }
+.foto-portada { background: var(--suave); color: var(--tinta); padding: 24px; min-height: 380px; aspect-ratio: 4 / 3; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; border: 1px solid var(--linea); }
+.foto-portada strong { font-size: clamp(5rem, 14vw, 11rem); line-height: .85; letter-spacing: -.1em; font-weight: 800; }
+.foto-portada strong span { color: var(--acento); font: inherit; }
+.foto-portada > span { font-family: 'Courier New', monospace; font-size: .78rem; text-transform: uppercase; }
+.imagen-destacada { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.pie-foto { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; font-size: .8rem; margin: 12px 0 0; }
+.pie-foto p { font-size: 1.35rem; font-weight: bold; line-height: 1.25; margin: 3px 0 0; }
 .accion { display: inline-block; background: var(--tinta); color: var(--papel); text-decoration: none; border: 1px solid var(--tinta); padding: 12px 20px; font-weight: bold; cursor: pointer; }
 .accion:hover { background: var(--acento); border-color: var(--acento); color: white; }
 .accion:disabled { opacity: .6; cursor: not-allowed; }
@@ -47,6 +55,12 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; }
 .texto-grande { font-size: clamp(1.3rem, 2.5vw, 2rem); line-height: 1.3; letter-spacing: -.025em; }
 .recorrido { display: block; padding: 20px 0; border-top: 2px solid var(--tinta); text-decoration: none; height: 100%; }
 .recorrido h3 { margin: 25px 0 12px; }
+.manifiesto { border-top: 0; }
+.manifiesto .etiqueta, .recorridos .etiqueta { color: var(--acento); }
+.manifiesto-detalle { max-width: 550px; }
+.indice-recorrido { display: flex; justify-content: space-between; align-items: center; font-family: 'Courier New', monospace; font-size: 1rem; color: var(--acento); }
+.recorrido:hover { border-top-color: var(--acento); }
+.recorrido p { max-width: 290px; }
 .titulo-pagina { padding: 65px 0 40px; }
 .filtros { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 25px; }
 .filtro { background: transparent; border: 1px solid var(--tinta); color: var(--tinta); padding: 8px 14px; cursor: pointer; }
@@ -82,13 +96,20 @@ dt { font-family: 'Courier New', monospace; font-size: .8rem; text-transform: up
 dd { margin: 0 0 18px; }
 .pie { margin-top: 24px; border-top: 1px solid var(--tinta); font-size: .8rem; }
 .pie p { margin: 0; }
+@media (max-width: 991px) {
+    .apertura-texto { padding: 18px 0 32px; }
+    .foto-portada { min-height: 0; }
+}
 @media (max-width: 767px) {
     .marco { padding-left: 18px; padding-right: 18px; }
     .cabecera-interior { gap: 18px; }
     nav { gap: 8px 16px; }
     .apertura { margin-top: 20px; margin-bottom: 35px; }
     .apertura-texto { padding: 18px 0 28px; }
-    .foto-portada { min-height: 300px; }
+    .foto-portada { padding: 18px; }
+    .edicion { font-size: .7rem; }
+    .inicio h1 { font-size: clamp(3rem, 12vw, 5rem); }
+    .pie-foto p { font-size: 1.1rem; }
     .titulo-pagina { padding-top: 40px; }
     .seccion { padding-bottom: 35px; }
 }

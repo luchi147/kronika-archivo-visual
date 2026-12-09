@@ -6,9 +6,8 @@
     <title>Inicio | KRONIKA</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/estilos.css">
-
 </head>
-<body>
+<body class="inicio">
     <a class="salto" href="#contenido">Saltar al contenido</a>
     <header class="cabecera">
         <div class="container marco cabecera-interior">
@@ -24,33 +23,72 @@
         </div>
     </header>
     <main id="contenido" class="container marco">
+        <div class="edicion">
+            <span>Archivo cultural independiente</span>
+            <span>Buenos Aires, Argentina / 2026</span>
+            <span>Edición 01</span>
+        </div>
         <section class="apertura row g-0 align-items-stretch">
-            <div class="col-lg-7 apertura-texto">
-                <p class="etiqueta">Archivo independiente / Edición 01</p>
-                <h1>La memoria<br>también se<br><em>mira.</em></h1>
-                <p class="bajada">Un archivo visual de las imágenes, lugares y relatos que construyen nuestra cultura.</p>
+            <div class="col-lg-6 apertura-texto">
+                <p class="etiqueta">01 / Una forma de mirar</p>
+                <h1>La memoria<br>también<br><em>se mira.</em></h1>
+                <p class="bajada">Imágenes, lugares y relatos que forman parte de nuestra identidad cultural.</p>
                 <a class="accion" href="archivo.html">Recorrer el archivo <span aria-hidden="true">↗</span></a>
             </div>
-            <div class="col-lg-5 apertura-imagen">
-                <div class="foto-portada" aria-label="Composición tipográfica de portada, fotografía pendiente">
-                    <span>KR / 001</span><strong>AR<br>CH<br>IVO</strong><span>BUENOS AIRES / ARG.</span>
+            <div class="col-lg-6 apertura-imagen">
+                <figure class="destacado">
+                    <!-- Cuando tengamos la fotografía autorizada, reemplazar solo el div foto-portada por una etiqueta img. -->
+                    <div class="foto-portada">
+                        <span>KR / ARQUITECTURA</span>
+                        <strong>001<span>.</span></strong>
+                        <span>Fotografía documental pendiente</span>
+                    </div>
+                    <figcaption class="pie-foto">
+                        <div><span class="etiqueta">Archivo 001</span><p>Elefante Blanco</p></div>
+                        <span>Villa Lugano, CABA</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="seccion manifiesto" aria-labelledby="manifiesto">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="etiqueta">02 / El proyecto</p>
+                    <h2 id="manifiesto">Mirar es una forma de recordar.</h2>
                 </div>
-                <p class="pie-foto">01 / Portada provisional. Imagen documental pendiente.</p>
+                <div class="col-md-8">
+                    <p class="texto-grande">KRONIKA es un archivo de la memoria visual argentina. Una invitación a detenernos en las imágenes que nos rodean y volver a mirar aquello que creíamos conocer.</p>
+                    <p class="manifiesto-detalle">Cine, arquitectura y espacios culturales se encuentran en una colección abierta a nuevas lecturas. Cada registro vincula una imagen con su contexto.</p>
+                </div>
             </div>
         </section>
-        <section class="seccion">
-            <div class="encabezado-seccion"><p class="etiqueta">01 / Manifiesto</p><h2>Mirar es una forma de recordar.</h2></div>
-            <div class="row g-4">
-                <div class="col-md-7"><p class="texto-grande">KRONIKA propone detener la mirada sobre aquello que forma parte de nuestra memoria visual: el cine, la ciudad y sus espacios culturales.</p></div>
-                <div class="col-md-5"><p>El archivo reúne fichas y recorridos que invitan a relacionar las imágenes con su contexto. No se trata solo de coleccionar: se trata de volver a mirar.</p></div>
+        <section class="seccion recorridos" aria-labelledby="recorridos">
+            <div class="encabezado-seccion">
+                <p class="etiqueta">03 / Índice de contenidos</p>
+                <h2 id="recorridos">Tres formas de explorar.</h2>
             </div>
-        </section>
-        <section class="seccion">
-            <div class="encabezado-seccion"><p class="etiqueta">02 / Recorridos</p><h2>Formas de explorar</h2></div>
             <div class="row g-4">
-                <div class="col-md-4"><a class="recorrido" href="archivo.html"><span class="etiqueta">01 — Colección</span><h3>El archivo</h3><p>Seis fichas iniciales. Filtrá por temática y abrí cada registro.</p><span aria-hidden="true">↗</span></a></div>
-                <div class="col-md-4"><a class="recorrido" href="explorar.html"><span class="etiqueta">02 — Investigación</span><h3>Archivo abierto</h3><p>Encontrá artículos de Wikipedia vinculados con la cultura argentina.</p><span aria-hidden="true">↗</span></a></div>
-                <div class="col-md-4"><a class="recorrido" href="juego.html"><span class="etiqueta">03 — Interacción</span><h3>Memoria visual</h3><p>Reconocé los registros del archivo a partir de sus pistas.</p><span aria-hidden="true">↗</span></a></div>
+                <div class="col-md-4">
+                    <a class="recorrido" href="archivo.html">
+                        <span class="indice-recorrido"><span>01</span><span aria-hidden="true">↗</span></span>
+                        <h3>El archivo</h3>
+                        <p>Seis registros de cine, arquitectura y cultura. Explorá sus fichas y filtrá por temática.</p>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="recorrido" href="explorar.html">
+                        <span class="indice-recorrido"><span>02</span><span aria-hidden="true">↗</span></span>
+                        <h3>Archivo abierto</h3>
+                        <p>Ampliá tu recorrido con información cultural disponible en Wikipedia.</p>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="recorrido" href="juego.html">
+                        <span class="indice-recorrido"><span>03</span><span aria-hidden="true">↗</span></span>
+                        <h3>Memoria visual</h3>
+                        <p>Poné a prueba lo que conocés del archivo a través de un desafío de preguntas.</p>
+                    </a>
+                </div>
             </div>
         </section>
     </main>
