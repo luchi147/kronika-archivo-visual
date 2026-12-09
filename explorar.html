@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivo abierto | KRONIKA</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/api.js" defer></script>
+</head>
+<body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+        <div class="container marco cabecera-interior">
+            <a class="marca" href="index.html">KRONIKA<span>.</span></a>
+            <nav aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="archivo.html">Archivo</a>
+                <a href="explorar.html" aria-current="page">Explorar</a>
+                <a href="juego.html">Desafío</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="creditos.html">Créditos</a>
+            </nav>
+        </div>
+    </header>
+    <main id="contenido" class="container marco">
+        <section class="titulo-pagina"><p class="etiqueta">02 / Investigación</p><h1>Archivo abierto<span>.</span></h1><p class="bajada">Un recorrido por artículos de Wikipedia para ampliar los registros de KRONIKA.</p></section>
+        <section class="seccion" aria-labelledby="buscar-titulo">
+            <h2 id="buscar-titulo">Elegí un tema</h2>
+            <form id="buscar" class="busqueda">
+                <label for="tema">Tema de investigación</label>
+                <select id="tema" name="tema"><option value="Arquitectura de Buenos Aires">Arquitectura de Buenos Aires</option><option value="Cine argentino">Cine argentino</option><option value="Cultura de Buenos Aires">Cultura de Buenos Aires</option></select>
+                <button class="accion" type="submit">Consultar archivo</button>
+            </form>
+            <p id="estado-api" role="status">Seleccioná un tema para consultar la API.</p>
+            <div id="resultados" class="row g-4"></div>
+            <p class="nota">Fuente: <a href="https://www.mediawiki.org/wiki/API:Search">MediaWiki Action API</a> / Wikipedia en español. Los resultados son referencias externas, no fichas curatoriales propias.</p>
+        </section>
+    </main>
+    <footer class="pie">
+        <div class="container marco pie-interior">
+            <p>KRONIKA / Archivo cultural independiente</p>
+            <a href="creditos.html">Buenos Aires, Argentina — 2026</a>
+        </div>
+    </footer>
+</body>
+</html>
