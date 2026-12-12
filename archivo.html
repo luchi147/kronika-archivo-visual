@@ -28,7 +28,7 @@
         <section class="titulo-pagina"><p class="etiqueta">01 / Colección</p><h1>El archivo<span>.</span></h1><p class="bajada">Registros de memoria y territorio, cine y fotografía urbana. Seleccioná una categoría y abrí una ficha para explorarla.</p></section>
         <section class="seccion" aria-labelledby="titulo-coleccion">
             <h2 id="titulo-coleccion" class="visualmente-oculto">Colección de registros</h2>
-            <div class="filtros" aria-label="Filtrar registros">
+            <div class="filtros" role="group" aria-label="Filtrar registros">
                 <button type="button" class="filtro activo" data-categoria="todos" aria-pressed="true">Todos</button>
                 <button type="button" class="filtro" data-categoria="Memoria y territorio" aria-pressed="false">Memoria y territorio</button>
                 <button type="button" class="filtro" data-categoria="Cine" aria-pressed="false">Cine</button>
@@ -40,7 +40,7 @@
         </section>
         <dialog id="ficha" aria-labelledby="ficha-titulo">
             <div class="dialogo-cabecera"><p id="ficha-numero" class="etiqueta"></p><button id="cerrar" type="button" class="filtro">Cerrar ×</button></div>
-            <h2 id="ficha-titulo"></h2>
+            <h2 id="ficha-titulo">Ficha del archivo</h2>
             <div id="ficha-imagen"></div>
             <p id="ficha-lugar" class="etiqueta"></p><p id="ficha-texto"></p>
             <div class="ficha-controles"><button type="button" id="anterior" class="filtro">← Anterior</button><button type="button" id="siguiente" class="filtro">Siguiente →</button></div>

@@ -1,58 +1,46 @@
 # KRONIKA — Archivo cultural independiente
 
-**Estado: borrador funcional de desarrollo, no entrega final.**
+*La memoria también se mira.*
 
-Propuesta de archivo digital sobre la memoria visual, con recorridos por cine, memoria y territorio, y fotografía urbana. Público propuesto: personas interesadas en cultura visual, cine y patrimonio urbano. Confirmar que la temática no coincide con el TP2 antes de continuar.
+KRONIKA nace de mi interés por la fotografía, el cine y la cultura visual. La idea del sitio es reunir distintas imágenes e intervenciones gráficas en un archivo digital que permita explorar la memoria, el territorio y las distintas formas de mirar lo cotidiano.
 
-- Estudiante: Luciano Escobar (confirmar datos)
-- Materia: Informática General 2026
-- Carrera: Artes Multimediales — Universidad Nacional de las Artes
-- Sitio publicado: pendiente
-- PDF de documentación: pendiente
-- Presentación visual: pendiente
+## Datos del proyecto
 
-## Cómo abrirlo
+- Estudiante: Luciano Escobar
+- Materia: Informática General — 2026
+- Carrera: Artes Multimediales
+- Universidad Nacional de las Artes (UNA)
 
-1. Descomprimir la carpeta `kronika_final` y abrirla en Visual Studio Code.
-2. Abrir `index.html` con Live Server. También se puede iniciar un servidor desde la carpeta con `python -m http.server 8000` y abrir `http://localhost:8000`.
-3. Mantener conexión a internet para cargar Bootstrap, jQuery y consultar la API.
-4. Crear un repositorio público propio y registrar las etapas y cambios reales mediante commits. No inventar historial ni entregar todo como un único commit.
+## Enlaces
 
-## Tecnologías y organización
+- Sitio publicado: pendiente de publicación.
+- PDF de documentación: pendiente de incorporar.
+- Presentación visual: pendiente de incorporar.
 
-- HTML5 semántico con `lang="es"` y codificación `UTF-8`.
-- CSS externo personalizado (`css/estilos.css`) y grilla responsive de Bootstrap 5.3.8: `container`, `row`, `col-md-*`, `col-lg-*`, `g-4`.
-- JavaScript sin framework de aplicación. Se usan arrays, objetos, funciones, ciclos, condicionales, eventos y DOM.
-- jQuery 3.7.1 se usa solo en `archivo.html` para gestionar los filtros y eventos delegados de botones creados dinámicamente. La elección toma como referencia la Clase 23 de la cátedra; se puede revisar si se prefiere otra librería.
-- MediaWiki Action API: consulta pública con `fetch`, `async`, `await`, JSON y creación de nodos del DOM. La documentación oficial es https://www.mediawiki.org/wiki/API:Search. Se solicitan hasta seis resultados por tema y se usan título, fragmento y pageid. Se contemplan respuestas vacías y errores de red.
-- Formspree: método POST con FormData y respuesta JSON. Documentación: https://help.formspree.io/articles/building-your-form/building-an-html-form. Requiere configuración real y prueba de recepción.
+## Tecnologías utilizadas
 
-## Páginas
+- HTML5: estructura de las páginas.
+- CSS: diseño e identidad visual del sitio.
+- Bootstrap: framework CSS para organizar la grilla y adaptar el sitio a diferentes pantallas.
+- JavaScript: programación de las funcionalidades e interacciones.
+- jQuery: librería utilizada para los filtros y eventos de la galería.
+- MediaWiki Action API: consulta de artículos de Wikipedia.
+- Formspree: envío de los datos del formulario de contacto por correo electrónico.
+- Git y GitHub: registro de los cambios durante el desarrollo.
 
-- `index.html`: portada, manifiesto y recorridos.
-- `archivo.html`: seis registros seleccionados, categorías, fichas ampliadas y navegación entre registros filtrados.
-- `explorar.html`: consulta a Wikipedia en español para ampliar el tema.
-- `juego.html`: desafío de seis preguntas visuales con puntuación, devolución y reinicio.
-- `contacto.html`: formulario con validación y envío preparado.
-- `creditos.html`: datos académicos, tecnologías y declaración inicial del uso de IA.
+## Secciones y funcionalidades
 
-## Pendientes imprescindibles
+- **Inicio:** presentación del proyecto y acceso a las distintas secciones.
+- **Archivo:** galería de seis piezas visuales que se pueden filtrar por categoría y explorar mediante fichas individuales.
+- **Explorar:** búsqueda de artículos de Wikipedia relacionados con los temas del archivo. La consulta se realiza con `fetch`, `async` y `await`, y los datos se procesan en formato JSON.
+- **Entrenar la mirada:** juego de seis preguntas sobre los recursos visuales de las imágenes, con puntuación, explicaciones y opción de volver a jugar.
+- **Contacto:** formulario con validaciones en JavaScript y envío de mensajes mediante Formspree.
+- **Créditos:** datos del estudiante, la materia y la universidad.
 
-### Fotografías y curaduría
+## Pruebas
 
-Se incorporaron seis imágenes aportadas por el estudiante en formato WebP. Completar la autoría, las fuentes originales, las licencias o permisos y la localización de las dos fotografías urbanas. Confirmar especialmente la procedencia de Plan B y los derechos de las imágenes base.
+Durante el desarrollo probé la navegación, la galería, el juego, las búsquedas en Wikipedia y el envío de mensajes. También revisé el sitio en diferentes tamaños de pantalla y validé los archivos HTML y CSS con los validadores del W3C. No se encontraron errores de validación en las versiones revisadas; el CSS tampoco presentó errores.
 
-### Formulario de contacto
+## Uso de inteligencia artificial
 
-1. Crear un formulario en https://formspree.io/ con el correo que se quiera utilizar para recibir mensajes.
-2. Copiar su endpoint público, con formato `https://formspree.io/f/IDENTIFICADOR`, y reemplazar `https://formspree.io/f/REEMPLAZAR_ID` en `contacto.html`.
-3. Configurar y verificar el correo en el panel de Formspree; probar un mensaje real desde el sitio publicado y comprobar que llega. No subir contraseñas ni claves privadas al repositorio.
-4. Si todavía no hay endpoint, el código evita el envío y muestra un aviso. No afirma que haya enviado el mensaje.
-
-## Verificación antes de rendir
-
-Consultar `documentacion/guia-proceso.md`. No marcar pruebas que no se hayan realizado. Validar cada HTML en https://validator.w3.org/nu/ y el CSS propio en https://jigsaw.w3.org/css-validator/. Revisar consola, teclado, teléfono, escritorio, red, rutas y envío real. Publicar con GitHub Pages o Netlify, y completar los enlaces reales de este README. Entregar el PDF y la presentación visual en el repositorio y los enlaces en EVAed según la consigna.
-
-## Uso de IA (declaración inicial, ampliar al finalizar)
-
-ChatGPT asistió con una propuesta inicial de identidad, arquitectura del sitio y generación de archivos HTML, CSS y JavaScript. Este borrador requiere revisión, comprensión y modificaciones por parte del estudiante. Registrar los aportes aceptados, cambios, errores, descartes, limitaciones, decisiones propias y pruebas realizadas; no afirmar actividades que aún no sucedieron.
+Utilicé ChatGPT como herramienta de apoyo para organizar el proyecto, generar el código inicial, desarrollar las funcionalidades y corregir errores. Fui seleccionando las imágenes, tomando decisiones sobre el diseño, aplicando cambios y probando el funcionamiento del sitio. En el PDF de documentación voy a explicar con más detalle cómo utilicé esta herramienta y qué modificaciones realicé durante el proceso.
