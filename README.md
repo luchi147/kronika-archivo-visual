@@ -13,10 +13,10 @@ KRONIKA nace de mi interés por la fotografía, el cine y la cultura visual. La 
 
 ## Enlaces
 
-- Sitio publicado: pendiente de publicación.
-- PDF de documentación: pendiente de incorporar.
-- Presentación visual: pendiente de incorporar.
-
+## Enlaces
+- [Sitio publicado](https://luchi147.github.io/kronika-archivo-visual/index.html)
+- [PDF de documentación](documentacion/KRONIKA_documentacion.pdf)
+- [Presentación visual](documentacion/KRONIKA_presentacion_visual.pdf)
 ## Tecnologías utilizadas
 
 - HTML5: estructura de las páginas.
@@ -43,4 +43,4 @@ Durante el desarrollo probé la navegación, la galería, el juego, las búsqued
 
 ## Uso de inteligencia artificial
 
-Utilicé ChatGPT como herramienta de apoyo para organizar el proyecto, generar el código inicial, desarrollar las funcionalidades y corregir errores. Fui seleccionando las imágenes, tomando decisiones sobre el diseño, aplicando cambios y probando el funcionamiento del sitio. En el PDF de documentación voy a explicar con más detalle cómo utilicé esta herramienta y qué modificaciones realicé durante el proceso.
+Utilicé ChatGPT como herramienta de apoyo para organizar el proyecto, generar el código inicial, desarrollar las funcionalidades y corregir errores. Fui seleccionando las imágenes, tomando decisiones sobre el diseño, aplicando cambios y probando el funcionamiento del sitio.En el PDF de documentación explico con más detalle cómo utilicé esta herramienta y qué modificaciones realicé durante el proceso.
