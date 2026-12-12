@@ -66,8 +66,10 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; }
 .registro .accion { align-self: flex-start; margin-top: auto; }
 .reserva-foto { background: var(--suave); color: var(--tinta); min-height: 215px; aspect-ratio: 4 / 3; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--linea); }
 .reserva-foto strong { font-size: clamp(3rem, 7vw, 6rem); letter-spacing: -.08em; line-height: 1; }
-.foto-registro { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: var(--suave); }
-#ficha-imagen .foto-registro { aspect-ratio: auto; max-height: 65vh; }
+/* Las imágenes de la colección conservan sus proporciones originales. */
+.foto-registro { display: block; width: 100%; height: auto; object-fit: contain; }
+.registro .accion { margin-top: 0; }
+#ficha-imagen .foto-registro { max-height: 65vh; object-fit: contain; }
 dialog { border: 1px solid var(--tinta); background: var(--papel); color: var(--tinta); max-width: 640px; width: calc(100% - 32px); max-height: 90vh; overflow: auto; padding: 26px; }
 dialog::backdrop { background: rgba(36, 34, 31, .75); }
 .dialogo-cabecera, .ficha-controles { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
