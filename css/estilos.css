@@ -110,3 +110,28 @@ dd { margin: 0 0 18px; }
     .titulo-pagina { padding-top: 40px; }
     .seccion { padding-bottom: 35px; }
 }
+
+/* Experiencia visual: imagen y opciones en dos columnas de Bootstrap. */
+.pagina-juego .titulo-pagina { padding-bottom: 24px; }
+.pagina-juego h1 { font-size: clamp(2.8rem, 7vw, 6.2rem); }
+.desafio-cabecera { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 24px; }
+.desafio-cabecera p { max-width: 680px; margin: 0; }
+.pagina-juego .panel-juego { padding: clamp(18px, 3vw, 32px); }
+.desafio-indicadores { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; border-bottom: 1px solid var(--linea); margin-bottom: 24px; padding-bottom: 12px; }
+.desafio-indicadores p { margin: 0; }
+#avance-juego { width: 130px; height: 8px; accent-color: var(--acento); }
+.mirada-obra { margin: 0; }
+.mirada-obra img { display: block; max-width: 100%; width: 100%; height: 340px; max-height: 42vh; object-fit: contain; background: var(--tinta); }
+.mirada-obra figcaption { margin-top: 10px; }
+.pagina-juego #pregunta { font-size: clamp(1.5rem, 2.7vw, 2.4rem); }
+.pagina-juego #opciones:empty, .pagina-juego #respuesta:empty { display: none; }
+.pagina-juego #opciones { margin: 16px 0; }
+.pagina-juego .opcion { cursor: pointer; }
+.pagina-juego .opcion:disabled { cursor: default; }
+.pagina-juego .opcion.correcta { background: #e2eadc; border-color: #35633d; }
+.pagina-juego .opcion.incorrecta { background: #f0ddd5; border-color: var(--acento); }
+.pagina-juego #respuesta { font-size: .95rem; line-height: 1.45; }
+@media (max-width: 767px) {
+    .mirada-obra img { height: 235px; max-height: none; }
+    .desafio-indicadores { margin-bottom: 16px; }
+}

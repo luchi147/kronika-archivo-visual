@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Memoria visual | KRONIKA</title>
+    <title>Entrenar la mirada | KRONIKA</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/estilos.css">
     <script src="js/juego.js" defer></script>
@@ -23,11 +23,38 @@
             </nav>
         </div>
     </header>
-    <main id="contenido" class="container marco">
-        <section class="titulo-pagina"><p class="etiqueta">03 / Experiencia interactiva</p><h1>Memoria visual<span>.</span></h1><p class="bajada">¿Cuánto recordás del archivo?</p></section>
-        <section class="seccion row g-4">
-            <div class="col-md-4"><h2>Las reglas</h2><p>Observá cada imagen y elegí el título del registro que corresponde. Tenés seis preguntas y sumás un punto por cada acierto. Podés volver a jugar al terminar.</p><a href="archivo.html">Consultar el archivo antes de jugar</a></div>
-            <div class="col-md-8"><div class="panel-juego"><p class="etiqueta" id="progreso">Desafío / 06 preguntas</p><h2 id="pregunta">¿Preparado?</h2><img id="imagen-pregunta" class="foto-registro" src="img/elefante-blanco.webp" alt="Edificio sobre fondo azul" hidden><div id="opciones"></div><p id="respuesta" role="status"></p><button id="avanzar" type="button" class="accion">Empezar desafío</button></div></div>
+    <main id="contenido" class="container marco pagina-juego">
+        <section class="titulo-pagina">
+            <p class="etiqueta">03 / Experiencia interactiva</p>
+            <h1>Entrenar la mirada<span>.</span></h1>
+            <p class="bajada">Mirar también es una forma de descubrir.</p>
+        </section>
+        <section class="seccion" aria-label="Desafío visual">
+            <div class="desafio-cabecera">
+                <p>Observá cada obra y elegí la opción que mejor describe su lenguaje visual. Son seis preguntas, un punto por acierto y sin límite de tiempo.</p>
+                <a href="archivo.html">Consultar el archivo ↗</a>
+            </div>
+            <div class="panel-juego">
+                <div class="desafio-indicadores">
+                    <p class="etiqueta" id="progreso">Desafío / 06 preguntas</p>
+                    <progress id="avance-juego" max="6" value="0" aria-label="Preguntas respondidas" hidden></progress>
+                </div>
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6">
+                        <figure class="mirada-obra">
+                            <img id="imagen-pregunta" src="img/elefante-blanco.webp" alt="Edificio en blanco y negro sobre fondo azul con un rectángulo rojo.">
+                            <figcaption class="etiqueta" id="obra-pregunta">Colección / KRONIKA</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-6">
+                        <h2 id="pregunta" tabindex="-1">¿Qué ves cuando mirás?</h2>
+                        <p id="introduccion-juego">Seis obras, seis maneras de observar. Explorá los detalles, los contrastes y las decisiones que construyen cada imagen.</p>
+                        <div id="opciones"></div>
+                        <p id="respuesta" role="status"></p>
+                        <button id="avanzar" type="button" class="accion">Empezar desafío →</button>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
     <footer class="pie">
