@@ -16,7 +16,7 @@ KRONIKA nace de mi interés por la fotografía, el cine y la cultura visual. La 
 ## Enlaces
 - [Sitio publicado](https://luchi147.github.io/kronika-archivo-visual/index.html)
 - [PDF de documentación](documentacion/KRONIKA_documentacion.pdf)
-- [Presentación visual](documentacion/KRONIKA_presentacion_visual.pdf)
+- [Presentación visual](documentacion/presentacion.pdf)
 ## Tecnologías utilizadas
 
 - HTML5: estructura de las páginas.
